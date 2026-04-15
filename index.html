@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tasks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="logo-icon">✅</div>
+        <h1>Tasks</h1>
+      </div>
+      <button id="theme-btn" title="Toggle dark mode">🌙</button>
+    </header>
+
+    <div class="input-row">
+      <input id="task-input" type="text" placeholder="What needs to be done?" autocomplete="off" />
+      <button id="add-btn" disabled>+</button>
+    </div>
+
+    <div class="card" id="card" style="display:none">
+      <div class="card-header">
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="active">Active</button>
+          <button class="filter-btn" data-filter="completed">Done</button>
+        </div>
+        <span id="active-count"></span>
+      </div>
+
+      <ul id="task-list"></ul>
+      <div id="empty-state">Nothing here yet.</div>
+
+      <div class="card-footer" id="card-footer" style="display:none">
+        <button id="clear-btn">Clear completed</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
